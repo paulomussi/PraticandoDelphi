@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>2025/09/30 21:31:07.000.716,=\\srv-arq-0\usuarios\paulo.mussi\Meus Documentos\Embarcadero\Studio\Projects\Unit2.pas</Transaction>
+    <Transaction>2025/09/30 21:31:36.000.281,\\srv-arq-0\usuarios\paulo.mussi\Meus Documentos\Embarcadero\Studio\Projects\Unit2.dfm=D:\TEMP\paulo\PraticandoDelphi\AtividadePanel\Uprincipal.dfm</Transaction>
+    <Transaction>2025/09/30 21:31:36.000.281,\\srv-arq-0\usuarios\paulo.mussi\Meus Documentos\Embarcadero\Studio\Projects\Unit2.pas=D:\TEMP\paulo\PraticandoDelphi\AtividadePanel\Uprincipal.pas</Transaction>
+    <Transaction>2025/09/30 21:31:41.000.256,\\srv-arq-0\usuarios\paulo.mussi\Meus Documentos\Embarcadero\Studio\Projects\Project3.dproj=D:\TEMP\paulo\PraticandoDelphi\AtividadePanel\Project.dproj</Transaction>
+  </Transactions>
+</BorlandProject>
